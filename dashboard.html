@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — FocusFlow</title>
+  <meta name="description" content="Your daily FocusFlow workspace for clear productivity and task momentum.">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="auth.css">
+  <link rel="stylesheet" href="dashboard.css">
+
+  <!-- Theme Init (Prevents Flash) -->
+  <script src="theme.js"></script>
+</head>
+<body class="dashboard-body">
+
+  <div class="app-shell">
+    
+    <!-- ==========================================
+         SIDEBAR NAVIGATION
+         ========================================== -->
+    <aside class="app-sidebar" id="app-sidebar">
+      <div>
+        <!-- Product Logo -->
+        <a href="dashboard.html" class="sidebar-brand" aria-label="FocusFlow Dashboard">
+          <div class="brand-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+          </div>
+          <span>FocusFlow</span>
+        </a>
+
+        <!-- Navigation Links -->
+        <ul class="sidebar-nav-group">
+          <li>
+            <a href="dashboard.html" class="sidebar-nav-item active">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7"/>
+                <rect x="14" y="3" width="7" height="7"/>
+                <rect x="14" y="14" width="7" height="7"/>
+                <rect x="3" y="14" width="7" height="7"/>
+              </svg>
+              <span>Overview</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="#tasks" class="sidebar-nav-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 11l3 3L22 4"/>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+              </svg>
+              <span>My Tasks</span>
+              <span class="sidebar-badge dyn-task-completed-count">3/5</span>
+            </a>
+          </li>
+
+          <li>
+            <button type="button" class="sidebar-nav-item" data-action="open-focus-mode" data-task="Finish portfolio homepage">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <span>Focus Mode</span>
+            </button>
+          </li>
+
+          <li>
+            <a href="#calendar" class="sidebar-nav-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+              <span>Calendar</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="#insights" class="sidebar-nav-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="20" x2="18" y2="10"/>
+                <line x1="12" y1="20" x2="12" y2="4"/>
+                <line x1="6" y1="20" x2="6" y2="14"/>
+              </svg>
+              <span>Insights</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Sidebar Bottom Profile & Actions -->
+      <div class="sidebar-footer">
+        <div class="sidebar-user-card">
+          <div class="sidebar-user-avatar dyn-user-avatar">US</div>
+          <div class="sidebar-user-info">
+            <span class="sidebar-user-name dyn-user-name">User</span>
+            <span class="sidebar-user-workspace dyn-user-workspace">Workspace</span>
+          </div>
+        </div>
+
+        <button type="button" class="btn-sidebar-signout" data-action="signout" aria-label="Sign out">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+            <polyline points="16 17 21 12 16 7"/>
+            <line x1="21" y1="12" x2="9" y2="12"/>
+          </svg>
+          <span>Sign Out</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- ==========================================
+         MAIN DASHBOARD WORKSPACE
+         ========================================== -->
+    <main class="app-main">
+      
+      <!-- Top Application Header -->
+      <header class="app-header">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <button class="mobile-sidebar-toggle" id="mobile-sidebar-toggle" aria-label="Toggle Navigation">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+          
+          <div>
+            <h1 class="header-greeting-title" id="dash-greeting">Good morning, User</h1>
+            <p class="header-greeting-sub">Here's what needs your attention today.</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <!-- Live Task Search Filter -->
+          <div class="header-search-box">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input type="text" id="header-search-input" placeholder="Search tasks...">
+          </div>
+
+          <!-- Theme Toggle Switch -->
+          <button type="button" class="theme-toggle-btn" aria-label="Toggle Theme" title="Toggle Light/Dark Theme">
+            <span class="theme-toggle-icon-wrap">
+              <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+                <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+              </svg>
+              <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: block;">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+            </span>
+          </button>
+
+          <!-- Notification Bell -->
+          <button type="button" class="notification-btn" aria-label="Notifications" title="No unread notifications">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+            </svg>
+            <span class="notification-dot"></span>
+          </button>
+
+          <!-- Header User Avatar -->
+          <div class="user-avatar-pill dyn-user-avatar" title="Active user">US</div>
+        </div>
+      </header>
+
+      <!-- Dashboard Body Content -->
+      <div class="dashboard-content">
+        
+        <!-- ==========================================
+             SECTION: TODAY'S FOCUS (HERO CARD)
+             ========================================== -->
+        <section class="focus-hero-card" aria-label="Today's Primary Focus">
+          <div class="focus-hero-content">
+            <span class="focus-hero-tag">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              Today's Focus
+            </span>
+            <h2 class="focus-hero-title">Finish portfolio homepage</h2>
+            <div class="focus-hero-meta">
+              <span class="focus-hero-status">
+                <span class="pulse-dot" style="background:#FFFFFF; box-shadow:none;"></span>
+                In progress
+              </span>
+              <span>• Target: 50m session</span>
+            </div>
+          </div>
+
+          <div class="focus-hero-actions">
+            <div class="focus-progress-circle-wrap">
+              <svg width="84" height="84">
+                <circle cx="42" cy="42" r="34" stroke="rgba(255,255,255,0.2)" stroke-width="7" fill="none"/>
+                <circle id="hero-focus-ring" cx="42" cy="42" r="34" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" fill="none" style="transition: stroke-dashoffset 0.5s ease;"/>
+              </svg>
+              <span class="focus-progress-pct dyn-task-progress-pct">72%</span>
+            </div>
+
+            <button type="button" class="btn-continue-focus" data-action="open-focus-mode" data-task="Finish portfolio homepage">
+              <span>Continue focus</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <!-- ==========================================
+             SECTION: TASKS & PRODUCTIVITY SUMMARY GRID
+             ========================================== -->
+        <div class="dashboard-grid">
+          
+          <!-- Column 1: Today's Tasks Interactive List -->
+          <div class="tasks-card" id="tasks">
+            <div class="tasks-card-header">
+              <div class="tasks-title-wrap">
+                <h3 class="tasks-card-title">Today's Tasks</h3>
+                <span class="eyebrow-badge dyn-task-completed-count" style="margin-bottom:0; padding:4px 10px; font-size:0.8rem;">
+                  3/5
+                </span>
+              </div>
+
+              <!-- Filter Tabs -->
+              <div class="tasks-filter-tabs">
+                <button type="button" class="tasks-tab active" data-filter="all">All</button>
+                <button type="button" class="tasks-tab" data-filter="active">Active</button>
+                <button type="button" class="tasks-tab" data-filter="completed">Done</button>
+              </div>
+            </div>
+
+            <!-- Quick Add Task Bar -->
+            <form class="task-add-form" id="add-task-form">
+              <input 
+                type="text" 
+                id="add-task-input" 
+                class="task-add-input" 
+                placeholder="+ Add a new task to your flow (press Enter)"
+                autocomplete="off"
+              >
+              <button type="submit" class="btn-add-task">
+                <span>Add Task</span>
+              </button>
+            </form>
+
+            <!-- Tasks List Container -->
+            <ul class="tasks-list" id="tasks-list-container">
+              <!-- Rendered dynamically by dashboard.js -->
+            </ul>
+          </div>
+
+          <!-- Column 2: Productivity Summary & Insights -->
+          <div class="dashboard-side-col">
+            
+            <!-- Widget 1: Productivity Summary -->
+            <div class="summary-widget-card" id="insights">
+              <div class="widget-title">
+                <span>Today's Progress</span>
+                <span class="dyn-task-progress-pct" style="color:var(--accent); font-weight:800;">72%</span>
+              </div>
+
+              <div class="progress-bar-container">
+                <div class="progress-bar-track">
+                  <div class="progress-bar-fill" id="summary-progress-bar" style="width: 72%;"></div>
+                </div>
+                <div class="progress-meta-row">
+                  <span class="dyn-task-count-text">3 / 5 tasks completed</span>
+                  <span>Target: 100%</span>
+                </div>
+              </div>
+
+              <div class="streak-pills-row">
+                <div class="streak-stat-box">
+                  <span class="streak-stat-num">🔥 4 Days</span>
+                  <span class="streak-stat-lbl">Focus Streak</span>
+                </div>
+                <div class="streak-stat-box">
+                  <span class="streak-stat-num">⏱️ 1h 45m</span>
+                  <span class="streak-stat-lbl">Deep Focus Logged</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Widget 2: Flow Insight Card -->
+            <div class="insight-widget-card">
+              <span class="insight-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                Flow Insight
+              </span>
+              <p class="insight-desc">
+                You have several tasks close to completion. Finishing one of them could create useful momentum for the rest of your day.
+              </p>
+              <button type="button" class="btn-insight-action" data-action="open-focus-mode" data-task="Improve mobile responsiveness">
+                <span>Start focus →</span>
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Minimal Application Footer -->
+      <footer class="app-footer-minimal">
+        <span>© 2026 FocusFlow Workspace • Connected</span>
+        <span>Keyboard: <kbd style="background:var(--bg-subtle); padding:2px 6px; border-radius:4px; border:1px solid var(--border-light);">Esc</kbd> closes modal</span>
+      </footer>
+
+    </main>
+
+  </div>
+
+  <!-- ==========================================
+       FOCUS MODE POMODORO TIMER MODAL
+       ========================================== -->
+  <div class="focus-modal-backdrop" id="focus-timer-modal" aria-hidden="true" role="dialog">
+    <div class="focus-modal-box">
+      <button class="focus-modal-close" id="focus-modal-close-btn" aria-label="Close Focus Mode">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+
+      <span class="focus-modal-header-tag">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        Focus Mode
+      </span>
+
+      <div class="focus-timer-task-name" id="focus-modal-task-name">Finish portfolio homepage</div>
+
+      <div class="focus-timer-display" id="focus-timer-display">25:00</div>
+
+      <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 20px;">
+        Stay focused on one task at a time. Minimize distractions and build clear momentum.
+      </p>
+
+      <!-- Preset Selection -->
+      <div class="focus-preset-btns">
+        <button type="button" class="preset-btn active" data-mins="25">25m Focus</button>
+        <button type="button" class="preset-btn" data-mins="15">15m Sprint</button>
+        <button type="button" class="preset-btn" data-mins="5">5m Break</button>
+      </div>
+
+      <!-- Controls -->
+      <div class="focus-timer-controls">
+        <button type="button" class="btn-timer-primary" id="timer-start-btn">Start</button>
+        <button type="button" class="btn-timer-reset" id="timer-reset-btn">Reset</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="auth.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

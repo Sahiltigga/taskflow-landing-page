@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Started Free — FocusFlow</title>
+  <meta name="description" content="Create your FocusFlow account and turn scattered work into calm, productive momentum.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="auth.css">
+
+  <!-- Theme Engine (Prevents Flash) -->
+  <script src="theme.js"></script>
+</head>
+<body class="auth-page">
+
+  <!-- Ambient Glow Orbs -->
+  <div class="auth-ambient-orb auth-ambient-orb-1"></div>
+  <div class="auth-ambient-orb auth-ambient-orb-2"></div>
+
+  <!-- Header with Back Link & Theme Switcher -->
+  <header class="auth-header">
+    <a href="index.html" class="auth-back-link" id="back-home-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M19 12H5M12 19l-7-7 7-7"/>
+      </svg>
+      <span>Back to FocusFlow</span>
+    </a>
+
+    <div style="display: flex; align-items: center; gap: 16px;">
+      <!-- Theme Toggle Button -->
+      <button type="button" class="theme-toggle-btn" aria-label="Toggle Theme" title="Toggle Light/Dark Theme">
+        <span class="theme-toggle-icon-wrap">
+          <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: block;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </span>
+      </button>
+
+      <div style="font-size: 0.88rem; color: var(--text-secondary);">
+        Already have an account? <a href="signin.html" class="auth-switch-link">Sign in →</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Auth Main Container -->
+  <main class="auth-container">
+    <div class="auth-card auth-card-wide">
+      
+      <!-- Brand Header -->
+      <div class="auth-brand">
+        <a href="index.html" class="auth-brand-logo" aria-label="FocusFlow Homepage">
+          <div class="auth-brand-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+          </div>
+          <span>FocusFlow</span>
+        </a>
+        <h1 class="auth-title">Get started in 30 seconds</h1>
+        <p class="auth-subtitle">No credit card required. Free forever for individuals and small teams.</p>
+      </div>
+
+      <!-- Quick Social Sign In -->
+      <div class="auth-social-group">
+        <button type="button" class="auth-social-btn" id="google-signup-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24">
+            <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+            <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+            <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+            <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+          </svg>
+          <span>Sign up with Google</span>
+        </button>
+
+        <button type="button" class="auth-social-btn" id="github-signup-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+          </svg>
+          <span>GitHub</span>
+        </button>
+      </div>
+
+      <div class="auth-divider">
+        <span>or create with email</span>
+      </div>
+
+      <!-- Sign Up Form -->
+      <form class="auth-form" id="signup-form" novalidate>
+        
+        <!-- Full Name -->
+        <div class="form-group">
+          <label class="form-label" for="signup-name">Full Name</label>
+          <div class="input-wrapper">
+            <span class="input-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            </span>
+            <input 
+              type="text" 
+              id="signup-name" 
+              class="form-input" 
+              placeholder="e.g. Maya Lin" 
+              required 
+              autocomplete="name"
+            >
+          </div>
+          <div class="form-error-msg" id="name-error">Please enter your full name.</div>
+        </div>
+
+        <!-- Work Email -->
+        <div class="form-group">
+          <label class="form-label" for="signup-email">Work Email</label>
+          <div class="input-wrapper">
+            <span class="input-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </span>
+            <input 
+              type="email" 
+              id="signup-email" 
+              class="form-input" 
+              placeholder="maya@company.com" 
+              required 
+              autocomplete="email"
+            >
+          </div>
+          <div class="form-error-msg" id="email-error">Please enter a valid work email.</div>
+        </div>
+
+        <!-- Password Field -->
+        <div class="form-group">
+          <label class="form-label" for="signup-password">Create Password</label>
+          <div class="input-wrapper">
+            <span class="input-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              </svg>
+            </span>
+            <input 
+              type="password" 
+              id="signup-password" 
+              class="form-input" 
+              placeholder="At least 6 characters" 
+              required 
+              autocomplete="new-password"
+            >
+            <button type="button" class="input-toggle-pwd" id="toggle-pwd-btn" aria-label="Toggle password visibility">
+              <svg id="eye-open-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+              <svg id="eye-closed-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/>
+                <line x1="1" y1="1" x2="23" y2="23"/>
+              </svg>
+            </button>
+          </div>
+          <!-- Strength indicator -->
+          <div class="pwd-strength-bar">
+            <div class="pwd-strength-step" id="strength-1"></div>
+            <div class="pwd-strength-step" id="strength-2"></div>
+            <div class="pwd-strength-step" id="strength-3"></div>
+          </div>
+          <div class="pwd-strength-text" id="strength-label">Password strength: None</div>
+          <div class="form-error-msg" id="password-error">Password must be at least 6 characters.</div>
+        </div>
+
+        <!-- Optional Workspace Name -->
+        <div class="form-group">
+          <label class="form-label" for="signup-workspace">Workspace / Team Name <span style="font-weight:400; color:var(--text-muted);">(optional)</span></label>
+          <div class="input-wrapper">
+            <span class="input-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </span>
+            <input 
+              type="text" 
+              id="signup-workspace" 
+              class="form-input" 
+              placeholder="e.g. Design Systems, Marketing, Personal"
+            >
+          </div>
+        </div>
+
+        <!-- Terms Agreement -->
+        <label class="form-checkbox-label" style="align-items: flex-start;">
+          <input type="checkbox" class="form-checkbox" id="terms-checkbox" checked style="margin-top: 3px;">
+          <span>I agree to FocusFlow's <a href="#" style="color:#10B981;">Terms of Service</a> and <a href="#" style="color:#10B981;">Privacy Policy</a>.</span>
+        </label>
+        <div class="form-error-msg" id="terms-error">You must accept the terms to continue.</div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="auth-submit-btn" id="signup-submit-btn">
+          <span>Create Free FocusFlow Account</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+
+      </form>
+
+      <!-- Switch to Sign In -->
+      <div class="auth-switch-text">
+        Already have an account?
+        <a href="signin.html" class="auth-switch-link">Sign In</a>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // If already logged in, redirect immediately to dashboard
+      if (typeof FocusFlowAuth !== 'undefined' && FocusFlowAuth.isAuthenticated()) {
+        window.location.href = 'dashboard.html';
+        return;
+      }
+
+      const signupForm = document.getElementById('signup-form');
+      const nameInput = document.getElementById('signup-name');
+      const emailInput = document.getElementById('signup-email');
+      const pwdInput = document.getElementById('signup-password');
+      const workspaceInput = document.getElementById('signup-workspace');
+      const termsCheckbox = document.getElementById('terms-checkbox');
+      const togglePwdBtn = document.getElementById('toggle-pwd-btn');
+      const eyeOpenIcon = document.getElementById('eye-open-icon');
+      const eyeClosedIcon = document.getElementById('eye-closed-icon');
+      const nameError = document.getElementById('name-error');
+      const emailError = document.getElementById('email-error');
+      const pwdError = document.getElementById('password-error');
+      const termsError = document.getElementById('terms-error');
+      const submitBtn = document.getElementById('signup-submit-btn');
+      const strength1 = document.getElementById('strength-1');
+      const strength2 = document.getElementById('strength-2');
+      const strength3 = document.getElementById('strength-3');
+      const strengthLabel = document.getElementById('strength-label');
+      const googleBtn = document.getElementById('google-signup-btn');
+      const githubBtn = document.getElementById('github-signup-btn');
+
+      // Password Strength Analyzer
+      pwdInput.addEventListener('input', () => {
+        const val = pwdInput.value;
+        let score = 0;
+        if (val.length >= 6) score++;
+        if (/[A-Z]/.test(val) || /[0-9]/.test(val)) score++;
+        if (/[^A-Za-z0-9]/.test(val) && val.length >= 8) score++;
+
+        strength1.style.background = score >= 1 ? '#EF4444' : '#E5E4DF';
+        strength2.style.background = score >= 2 ? '#F59E0B' : '#E5E4DF';
+        strength3.style.background = score >= 3 ? '#10B981' : '#E5E4DF';
+
+        if (score === 0) strengthLabel.textContent = 'Password strength: None';
+        else if (score === 1) {
+          strengthLabel.textContent = 'Password strength: Weak';
+          strengthLabel.style.color = '#EF4444';
+        } else if (score === 2) {
+          strengthLabel.textContent = 'Password strength: Good';
+          strengthLabel.style.color = '#F59E0B';
+        } else {
+          strengthLabel.textContent = 'Password strength: Excellent 🚀';
+          strengthLabel.style.color = '#10B981';
+        }
+      });
+
+      // Password Toggle
+      togglePwdBtn?.addEventListener('click', () => {
+        const isPassword = pwdInput.type === 'password';
+        pwdInput.type = isPassword ? 'text' : 'password';
+        eyeOpenIcon.style.display = isPassword ? 'none' : 'block';
+        eyeClosedIcon.style.display = isPassword ? 'block' : 'none';
+      });
+
+      // Social Registration
+      const handleSocial = async (provider) => {
+        try {
+          FocusFlowAuth.showToast(`Connecting with ${provider}...`, 'success', 1000);
+          const res = await FocusFlowAuth.socialLogin(provider);
+          FocusFlowAuth.setPendingToast(`Welcome to FocusFlow, ${res.user.name}! Your workspace is ready.`);
+          window.location.href = 'dashboard.html';
+        } catch (err) {
+          FocusFlowAuth.showToast(err.message || 'Registration failed', 'error');
+        }
+      };
+
+      googleBtn?.addEventListener('click', () => handleSocial('Google'));
+      githubBtn?.addEventListener('click', () => handleSocial('GitHub'));
+
+      // Form Submission
+      signupForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const name = nameInput.value.trim();
+        const email = emailInput.value.trim();
+        const password = pwdInput.value;
+        const workspace = workspaceInput.value.trim();
+        let hasError = false;
+
+        // Reset errors
+        nameError.classList.remove('visible');
+        emailError.classList.remove('visible');
+        pwdError.classList.remove('visible');
+        termsError.classList.remove('visible');
+        nameInput.classList.remove('has-error');
+        emailInput.classList.remove('has-error');
+        pwdInput.classList.remove('has-error');
+
+        if (!name || name.length < 2) {
+          nameError.classList.add('visible');
+          nameInput.classList.add('has-error');
+          hasError = true;
+        }
+
+        if (!email || !email.includes('@') || !email.includes('.')) {
+          emailError.classList.add('visible');
+          emailInput.classList.add('has-error');
+          hasError = true;
+        }
+
+        if (!password || password.length < 6) {
+          pwdError.classList.add('visible');
+          pwdInput.classList.add('has-error');
+          hasError = true;
+        }
+
+        if (!termsCheckbox.checked) {
+          termsError.classList.add('visible');
+          hasError = true;
+        }
+
+        if (hasError) return;
+
+        // Loading state
+        submitBtn.classList.add('loading');
+        submitBtn.innerHTML = `<span>Creating your workspace...</span>`;
+
+        try {
+          const result = await FocusFlowAuth.signUp(name, email, password, workspace);
+          FocusFlowAuth.setPendingToast(`Account created! Welcome to FocusFlow, ${result.user.name}! 🎉`);
+          window.location.href = 'dashboard.html';
+        } catch (err) {
+          submitBtn.classList.remove('loading');
+          submitBtn.innerHTML = `<span>Create Free FocusFlow Account</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>`;
+          FocusFlowAuth.showToast(err.message, 'error', 4500);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

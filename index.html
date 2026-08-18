@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusFlow — Turn Scattered Work into Clear Momentum</title>
+  <meta name="description" content="FocusFlow turns tasks, ideas, and priorities into a calm, intelligent daily workflow so you always know what deserves your attention next.">
+  <meta name="theme-color" content="#FAF9F5">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="FocusFlow — A calmer way to get things done">
+  <meta property="og:description" content="Turn scattered work into clear momentum with FocusFlow' intelligent, lightweight workspace.">
+  <meta property="og:type" content="website">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="auth.css">
+
+  <!-- Theme Init (Prevents Flash) -->
+  <script src="theme.js"></script>
+</head>
+<body>
+
+  <!-- ==========================================
+       SECTION 1: NAVIGATION
+       ========================================== -->
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Main Navigation">
+      <div class="container">
+        <a href="index.html" class="brand-logo" aria-label="FocusFlow Homepage">
+          <div class="brand-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+          </div>
+          <span>FocusFlow</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#product" class="nav-link">Product</a></li>
+          <li><a href="#how-it-works" class="nav-link">How it works</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+        </ul>
+
+        <div class="nav-actions" id="nav-actions-container">
+          <!-- Theme Toggle Button -->
+          <button type="button" class="theme-toggle-btn" aria-label="Toggle Theme" title="Toggle Light/Dark Theme">
+            <span class="theme-toggle-icon-wrap">
+              <svg class="sun-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+                <circle cx="12" cy="12" r="5"/>
+                <line x1="12" y1="1" x2="12" y2="3"/>
+                <line x1="12" y1="21" x2="12" y2="23"/>
+                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                <line x1="1" y1="12" x2="3" y2="12"/>
+                <line x1="21" y1="12" x2="23" y2="12"/>
+                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+              </svg>
+              <svg class="moon-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+            </span>
+          </button>
+
+          <a href="signin.html" class="btn btn-secondary" id="nav-signin-btn">Sign in</a>
+          <a href="signup.html" class="btn btn-primary btn-icon-right" id="nav-signup-btn">
+            <span>Get started</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <button class="mobile-menu-btn" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav-overlay" id="mobile-nav" aria-hidden="true">
+      <ul class="mobile-nav-links">
+        <li><a href="#product">Product</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#features">Features</a></li>
+      </ul>
+      <div style="display:flex; flex-direction:column; gap:12px;" id="mobile-nav-actions">
+        <a href="signup.html" class="btn btn-primary" style="text-align:center;">Get started — it's free</a>
+        <a href="signin.html" class="btn btn-secondary" style="text-align:center;">Sign in</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         SECTION 2: HERO SECTION
+         ========================================== -->
+    <section class="hero" id="product">
+      <div class="container">
+        <div class="hero-content reveal-on-scroll">
+          <div class="eyebrow-badge">
+            <span class="pulse-dot"></span>
+            <span>A calmer way to get things done.</span>
+          </div>
+
+          <h1 class="hero-headline">
+            Turn scattered work into <span class="highlight">clear momentum.</span>
+          </h1>
+
+          <p class="hero-subhead">
+            FocusFlow turns tasks, ideas, and priorities into a focused workflow so you always know what deserves your attention next.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="signup.html" class="btn btn-primary btn-icon-right" id="hero-get-started-btn" style="padding: 14px 28px; font-size: 1.05rem;">
+              <span>Get started — it's free</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#how-it-works" class="btn btn-secondary" style="padding: 14px 24px; font-size: 1.05rem;">
+              <span>See how it works ↓</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- HERO PRODUCT VISUAL MOCKUP -->
+        <div class="hero-visual-wrapper reveal-on-scroll delay-1">
+          <div class="dashboard-mockup" id="hero-dashboard">
+            
+            <!-- Window Control Bar -->
+            <div class="dash-window-bar">
+              <div class="window-controls">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="window-title-pill">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                FocusFlow.app/workspace/sahil
+              </div>
+              <button class="dash-mode-toggle" id="focus-toggle-btn" aria-label="Toggle Focus Mode">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                <span>Focus mode</span>
+              </button>
+            </div>
+
+            <!-- Workspace Body Grid -->
+            <div class="dash-body">
+              
+              <!-- Sidebar -->
+              <aside class="dash-sidebar">
+                <div>
+                  <div class="sidebar-section-title">Workspace</div>
+                  <ul class="sidebar-menu">
+                    <li class="sidebar-item active">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                      <span>Today's Focus</span>
+                      <span class="badge">3</span>
+                    </li>
+                    <li class="sidebar-item">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                      <span>Priorities</span>
+                    </li>
+                    <li class="sidebar-item">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                      <span>Ideas & Notes</span>
+                    </li>
+                    <li class="sidebar-item">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                      <span>Insights</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div class="sidebar-footer-card">
+                  <h5>Daily Momentum</h5>
+                  <p>Turn small snacks of tasks into continuous workflow progress.</p>
+                </div>
+              </aside>
+
+              <!-- Main Dashboard Area -->
+              <div class="dash-main">
+                
+                <!-- Greeting Header -->
+                <div class="dash-header">
+                  <div class="user-greeting">
+                    <h3>Good morning, Sahil 👋</h3>
+                    <p>Tuesday · Intelligent Focus Mode Active</p>
+                  </div>
+                  <div class="today-date-pill">Aug 18, 2026</div>
+                </div>
+
+                <!-- Focus Hero Card -->
+                <div class="focus-card">
+                  <div>
+                    <div class="focus-meta-label">CURRENT TOP FOCUS</div>
+                    <div class="focus-title">Finish portfolio homepage polish</div>
+                    <div class="focus-progress-wrapper">
+                      <div class="focus-progress-bar-bg">
+                        <div class="focus-progress-fill" style="width: 72%;"></div>
+                      </div>
+                      <span class="focus-progress-percent">72%</span>
+                    </div>
+                  </div>
+                  <span class="tag-medium" style="padding: 6px 14px; font-size: 0.8125rem;">In Progress</span>
+                </div>
+
+                <!-- Task List + AI Insight Grid -->
+                <div class="dash-tasks-grid">
+                  
+                  <!-- Checkable Task Rows -->
+                  <div class="tasks-container">
+                    <div class="tasks-header">
+                      <h4>Priority Queue</h4>
+                      <span class="tasks-count-pill">2/3 completed</span>
+                    </div>
+
+                    <!-- Task Item 1 -->
+                    <div class="task-row completed" id="task-1">
+                      <div class="task-checkbox">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                      </div>
+                      <span class="task-text">Finish hero section design</span>
+                      <span class="task-tag tag-high">High</span>
+                    </div>
+
+                    <!-- Task Item 2 -->
+                    <div class="task-row completed" id="task-2">
+                      <div class="task-checkbox">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                      </div>
+                      <span class="task-text">Polish responsive layout for 390px</span>
+                      <span class="task-tag tag-medium">Medium</span>
+                    </div>
+
+                    <!-- Task Item 3 -->
+                    <div class="task-row" id="task-3">
+                      <div class="task-checkbox">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12"/>
+                        </svg>
+                      </div>
+                      <span class="task-text">Deploy landing page to static host</span>
+                      <span class="task-tag tag-low">Next</span>
+                    </div>
+                  </div>
+
+                  <!-- AI Suggestion Card -->
+                  <div class="ai-insight-card">
+                    <div>
+                      <div class="ai-header">
+                        <div class="ai-icon-badge">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                        </div>
+                        <span class="ai-header-label">FLOW INSIGHT</span>
+                      </div>
+                      <p class="ai-quote">
+                        "You have 3 high-priority tasks today. Start with the one closest to completion to build early momentum."
+                      </p>
+                    </div>
+                    <button class="ai-action-btn" id="start-focus-btn">
+                      <span>Start focus →</span>
+                    </button>
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 3: CHAOS TO CLARITY (3-STEP WORKFLOW)
+         ========================================== -->
+    <section class="workflow-section" id="how-it-works">
+      <div class="container">
+        
+        <div class="section-header reveal-on-scroll">
+          <h2 class="section-title">From chaos to clarity.</h2>
+          <p class="section-desc">
+            Stop drowning in long project boards. FocusFlow distills your work into three simple steps.
+          </p>
+        </div>
+
+        <div class="workflow-steps-grid">
+          
+          <!-- Step 01 -->
+          <div class="step-card reveal-on-scroll delay-1">
+            <div>
+              <span class="step-num">01</span>
+              <div class="step-content">
+                <h3>Capture</h3>
+                <p>Drop in tasks, ideas, and notes without worrying about organizing everything immediately.</p>
+              </div>
+            </div>
+            <div class="step-visual">
+              <div class="scattered-pill-demo">
+                <span class="mini-pill">Voice note</span>
+                <span class="mini-pill active">+ Quick task</span>
+                <span class="mini-pill">Meeting outline</span>
+                <span class="mini-pill">Feature idea</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 02 -->
+          <div class="step-card reveal-on-scroll delay-2">
+            <div>
+              <span class="step-num">02</span>
+              <div class="step-content">
+                <h3>Prioritize</h3>
+                <p>FocusFlow identifies what deserves attention first so mental clutter disappears.</p>
+              </div>
+            </div>
+            <div class="step-visual">
+              <div class="priority-rank-demo">
+                <div class="rank-item">
+                  <span class="num">1</span>
+                  <span>Portfolio polish (Impact)</span>
+                </div>
+                <div class="rank-item">
+                  <span class="num">2</span>
+                  <span>Review client feedback</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 03 -->
+          <div class="step-card reveal-on-scroll delay-3">
+            <div>
+              <span class="step-num">03</span>
+              <div class="step-content">
+                <h3>Flow</h3>
+                <p>Work through a focused queue instead of constantly deciding what to do next.</p>
+              </div>
+            </div>
+            <div class="step-visual">
+              <div class="single-focus-demo">
+                <span class="focus-dot-pulse"></span>
+                <span class="focus-demo-text">Single focus active · 25:00</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 4: SECOND PRODUCT SHOWCASE ("LESS PLANNING. MORE PROGRESS.")
+         ========================================== -->
+    <section class="showcase-section">
+      <div class="container">
+        <div class="showcase-grid">
+          
+          <!-- Left Visual: Interactive Workspace Preview -->
+          <div class="showcase-visual reveal-on-scroll">
+            <div class="showcase-card-header">
+              <h4>Today's Queue</h4>
+              <div class="timer-badge">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                Focus Mode: On
+              </div>
+            </div>
+            <div class="showcase-item-list">
+              <div class="showcase-item">
+                <div class="showcase-item-info">
+                  <span class="focus-dot-pulse"></span>
+                  <div>
+                    <div class="title">Deploy production landing page</div>
+                    <div class="time">Est. 15 mins · High Priority</div>
+                  </div>
+                </div>
+                <span class="tag-high" style="font-size:0.75rem; padding: 2px 8px; border-radius: 99px;">Top Focus</span>
+              </div>
+
+              <div class="showcase-item" style="opacity: 0.85;">
+                <div class="showcase-item-info">
+                  <div style="width:8px; height:8px; border-radius:50%; background:#CBD5E1;"></div>
+                  <div>
+                    <div class="title">Review design system specs</div>
+                    <div class="time">Est. 20 mins · Secondary</div>
+                  </div>
+                </div>
+                <span class="tag-medium" style="font-size:0.75rem; padding: 2px 8px; border-radius: 99px;">Up Next</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Text Content -->
+          <div class="showcase-text-content reveal-on-scroll delay-1">
+            <h2>Less planning.<br>More progress.</h2>
+            <p>
+              Traditional tools demand hours of sorting, tagging, and organizing. FocusFlow shifts your energy from managing work to executing it.
+            </p>
+
+            <div class="feature-pill-list">
+              <div class="feature-pill-item">
+                <div class="feature-check-icon">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h5>Focus queue</h5>
+                  <p>Know exactly what task to execute next without second-guessing.</p>
+                </div>
+              </div>
+
+              <div class="feature-pill-item">
+                <div class="feature-check-icon">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h5>Smart priorities</h5>
+                  <p>Surfaces urgent items without adding manual planning overhead.</p>
+                </div>
+              </div>
+
+              <div class="feature-pill-item">
+                <div class="feature-check-icon">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h5>Daily reset</h5>
+                  <p>Start each morning with a fresh, calm workspace automatically.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 5: FEATURE GRID (4 RESTRAINED CARDS)
+         ========================================== -->
+    <section class="features-section" id="features">
+      <div class="container">
+        
+        <div class="section-header reveal-on-scroll">
+          <h2 class="section-title">Designed for clarity.</h2>
+          <p class="section-desc">
+            Everything you need for an effortless workflow, and nothing you don't.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          
+          <!-- Card 1 -->
+          <div class="feature-card reveal-on-scroll delay-1">
+            <div class="feature-icon-wrapper">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h3>Focus Queue</h3>
+              <p>Eliminate decision fatigue by having your highest-impact action item clearly presented at all times.</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="feature-card reveal-on-scroll delay-2">
+            <div class="feature-icon-wrapper">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+            </div>
+            <div>
+              <h3>Smart Priorities</h3>
+              <p>FocusFlow automatically evaluates deadlines, effort, and context to rank what truly matters next.</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="feature-card reveal-on-scroll delay-1">
+            <div class="feature-icon-wrapper">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 4v6h-6"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+            </div>
+            <div>
+              <h3>Daily Reset</h3>
+              <p>Unfinished work rolls over gracefully. Start every day with a clean, intentional focus slate.</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="feature-card reveal-on-scroll delay-2">
+            <div class="feature-icon-wrapper">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <div>
+              <h3>Progress Without Pressure</h3>
+              <p>Track your personal momentum with calm, meaningful indicators instead of anxiety-inducing scoreboards.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SECTION 6: FINAL CTA & MODAL PREVIEW
+         ========================================== -->
+    <section class="final-cta-section">
+      <div class="container">
+        <div class="cta-box reveal-on-scroll">
+          <h2>Your next step is already waiting.</h2>
+          <p>Bring your tasks into focus and make today easier to navigate.</p>
+          <a href="signup.html" class="btn btn-accent btn-icon-right" id="footer-get-started-btn" style="padding: 16px 36px; font-size: 1.1rem; text-decoration:none;">
+            <span>Start with FocusFlow →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       SECTION 7: MODAL PREVIEW ("WORKSPACE READY")
+       ========================================== -->
+  <div class="modal-backdrop" id="preview-modal" aria-hidden="true" role="dialog">
+    <div class="modal-content">
+      <button class="modal-close-btn" data-close-modal aria-label="Close modal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h3>Your workspace is ready</h3>
+      <p>Welcome to FocusFlow! You can test the interactive hero workspace directly on this homepage right now.</p>
+      <button class="btn btn-primary" data-close-modal style="width: 100%;">
+        Explore Interactive Workspace
+      </button>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       SECTION 8: FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="brand-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <span>FocusFlow</span>
+          </a>
+          <p>A calmer, intelligent way to turn scattered tasks into daily momentum.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Product</h5>
+          <ul class="footer-links">
+            <li><a href="#product">Overview</a></li>
+            <li><a href="#features">Focus Queue</a></li>
+            <li><a href="#how-it-works">How it works</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Resources</h5>
+          <ul class="footer-links">
+            <li><a href="#how-it-works">Documentation</a></li>
+            <li><a href="#features">Workflows</a></li>
+            <li><a href="signup.html">Get Started</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul class="footer-links">
+            <li><a href="signin.html">Sign In</a></li>
+            <li><a href="signup.html">Create Account</a></li>
+            <li><a href="mailto:support@focusflow.io">Contact</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 FocusFlow Inc. All rights reserved.</span>
+        <span>Crafted for high focus & momentum.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="auth.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
